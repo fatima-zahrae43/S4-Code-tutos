@@ -1,187 +1,319 @@
-
+/* Style général */
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #faf9f6;
-    color: #292722;
+    background-color: #ffffff;
+    color: #292929;
 }
 
-/* HEADER */
+a {
+    text-decoration: none;
+}
+
+/* Header */
 header {
-    width: 95%;
-    margin: 25px auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 22px 5%;
 }
 
 .logo {
-    font-size: 20px;
-    font-weight: bold;
-    color: #8b735e;
+    color: #321b2b;
+    font-size: 24px;
+}
+
+.logo i {
+    color: #800020;
+    margin-right: 7px;
+}
+
+.logo span {
+    color: #800020;
 }
 
 nav {
     display: flex;
-    gap: 25px;
+    gap: 30px;
 }
 
 nav a {
-    text-decoration: none;
-    color: #555;
-    font-size: 13px;
+    color: #39313a;
+    font-size: 15px;
 }
 
-.join, .discover {
-    background-color: #a98468;
-    color: white;
-    text-decoration: none;
-    border-radius: 20px;
-    padding: 12px 20px;
-    font-size: 13px;
+
+
+nav a:hover {
+    color: #800020;
 }
 
-/* HERO */
-.hero {
-    text-align: center;
-    padding: 110px 20px;
+.boutons-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
-.hero small {
-    color: #a98468;
-    font-size: 12px;
-}
-
-.hero h1 {
-    font-size: 34px;
-    margin: 20px 0;
-}
-
-.hero p {
+.boutons-header a {
+    padding: 11px 22px;
+    border-radius: 30px;
     font-size: 14px;
-    color: #777;
+}
+
+.boutons-header a:first-child {
+    border: 1px solid #800020;
+    color: #800020;
+}
+
+.boutons-header a:last-child {
+    background-color: #800020;
+    color: white;
+}
+
+/* Première section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 5% 75px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-label {
+    color: #800020;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 23px;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+    color: #321b2b;
+}
+
+.hero-text h1 span {
+    color: #800020;
+}
+
+.hero-text p:not(.hero-label) {
+    font-size: 15px;
     line-height: 1.8;
+    color: #514b55;
 }
 
-.discover {
-    display: inline-block;
-    margin-top: 25px;
+.hero-image {
+    flex: 1;
 }
 
-/* ABOUT */
-.about {
+.hero-image img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+/* Section hobbies */
+.activites {
+    padding: 45px 5% 75px;
+}
+
+.activites h2 {
     text-align: center;
-    padding: 40px 20px;
+    color: #800020;
+    font-size: 27px;
+    margin-bottom: 38px;
 }
 
-.about h2 {
-    font-size: 22px;
+.cartes {
+    display: flex;
+    gap: 25px;
+}
+
+.carte {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.carte img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.carte-contenu {
+    padding: 20px;
+}
+
+.carte h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #321b2b;
+}
+
+.carte p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #555555;
+}
+
+/* Comment ça marche */
+.comment-ca-marche {
+    padding: 45px 5% 80px;
+}
+
+.comment-ca-marche h2 {
+    text-align: center;
+    color: #800020;
+    font-size: 27px;
+    margin-bottom: 40px;
+}
+
+.etapes {
+    display: flex;
+    gap: 25px;
+}
+
+.etape {
+    flex: 1;
+    padding: 20px;
+    border-left: 3px solid #800020;
+}
+
+.etape h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.etape p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+/* Section inscription */
+.inscription {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 22px;
+    padding: 45px 5% 80px;
+}
+
+.inscription h2 {
+    color: #800020;
+    font-size: 26px;
     margin-bottom: 15px;
 }
 
-.about-text {
-    font-size: 13px;
-    color: #777;
-    line-height: 1.8;
-}
-
-.about-list {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 30px;
-}
-.about-card {
-    background-color: white;
-    border: 1px solid #eee9e2;
-    border-radius: 12px;
-    padding: 20px;
-    width: 25%;
-    text-align: left;
-}
-
-.about-card h3 {
-    color: #a98468;
+.inscription p {
     font-size: 16px;
-    margin-bottom: 10px;
+    line-height: 1.7;
 }
 
-.about-card p {
-    font-size: 12px;
-    color: #777;
+.inscription strong {
+    color: #800020;
 }
 
-/* ACTIVITIES */
-.activities {
-    width: 92%;
-    margin: auto;
-    padding: 30px 0 70px;
+.inscription a {
+    display: inline-block;
+    background-color: #800020;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 30px;
+    white-space: nowrap;
 }
 
-.section-title {
-    text-align: center;
-    margin-bottom: 30px;
+.inscription a i {
+    margin-left: 9px;
 }
 
-.section-title h2 {
-    font-size: 22px;
-}
-
-.section-title p {
-    font-size: 12px;
-    color: #888;
-    margin-top: 10px;
-}
-
-.activity-list {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.activity {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    background-color: white;
-    border: 1px solid #eee9e2;
-    padding: 15px;
-    border-radius: 12px;
-}
-
-.activity img {
-    width: 130px;
-    height: 85px;
-    border-radius: 8px;
-}
-
-.activity h3 {
-    font-size: 15px;
-    margin-bottom: 7px;
-}
-
-.activity p {
-    font-size: 12px;
-    color: #888;
-}
-
-.arrow {
-    margin-left: auto;
-    color: #a98468;
-    font-size: 20px;
-    text-decoration: none;
-    padding: 10px;
-}
-
-/* FOOTER */
+/* Footer */
 footer {
-    text-align: center;
-    padding: 25px;
-    font-size: 12px;
-    color: #888;
-    border-top: 1px solid #eee9e2;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 5%;
+}
+
+footer .logo {
+    font-size: 24px;
+}
+
+footer p {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: 240px;
+    }
+
+    .cartes {
+        flex-direction: column;
+    }
+
+    .carte img {
+        height: 210px;
+    }
+
+    .etapes {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .inscription {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 18px;
+        text-align: center;
+    }
 }
