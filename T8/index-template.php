@@ -90,7 +90,6 @@
         <?php endif; ?>">
         <?= htmlspecialchars($article['categorie_libelle']) ?>
     </span>
-    
             <div class="carte-contenu">
             <?php if ($article['id'] == 1): ?>
             <small class="badge-special">⭐ À la une</small>

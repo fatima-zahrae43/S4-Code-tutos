@@ -39,7 +39,6 @@ je construis des projets pour apprendre et progresser</p>
 <p>Quelques projets sur lesquels j'ai travaillé </p>
 <div class="liste-projets"> 
 
-
 <?php foreach ($projets as $cart):?>
 <article class="carte ">
 <h3> 
@@ -50,9 +49,9 @@ je construis des projets pour apprendre et progresser</p>
  </h3> 
 <P> <?= htmlspecialchars ($cart ['description'])?>  </P>
 <?php if($cart['id']== 2 ):?>
-    <P class="proje1">Projet de loisirs</P>
+    <P>Projet de loisirs</P>
    <?php else :?>
-    <P class="proje2">Projet de stages</P>
+    <P>Projet de stages</P>
     <?php endif;?>
 <a href="cart.php?id=<?= $cart['id'] ?>" class ="bouton"> 
     <?= htmlspecialchars ($cart ['link'])?></a>

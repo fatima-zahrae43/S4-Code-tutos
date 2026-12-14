@@ -212,7 +212,15 @@ a {
     background-color: #f0f6ff;
     color: #1c5bba;
 }
+.etiquette-categorie.bleu {
+    background-color: #e0efff;
+    color: #1c5bba;
+}
 
+.etiquette-categorie.rose {
+    background-color: #fce7f3;
+    color: #be185d;
+}
 .carte-contenu {
     padding: 16px;
 }
